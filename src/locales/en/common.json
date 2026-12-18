@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "StackLens",
+    "tagline": "Interactive visual learning for full-stack software engineering."
+  },
+  "nav": {
+    "home": "Home",
+    "modules": "Modules",
+    "lesson": "Lesson Preview",
+    "about": "About",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar"
+  },
+  "controls": {
+    "language": "Language",
+    "theme": "Theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme",
+    "english": "English",
+    "tamil": "தமிழ்"
+  },
+  "home": {
+    "badge": "Phase 1 · Architecture Setup",
+    "title": "See how full-stack systems actually work",
+    "description": "StackLens combines interactive 2D diagrams, 3D scenes, and deterministic simulations to make engineering concepts intuitive.",
+    "exampleLabel": "Sample bilingual explanation",
+    "exampleSentence": "The client sends a request to the server.",
+    "ctaModules": "Browse Modules",
+    "ctaLesson": "Open Lesson Route",
+    "simulationCardTitle": "Simulation state stays language-independent",
+    "simulationCardDescription": "Switching between English and Tamil never resets playback or timeline state.",
+    "simulationStep": "Step {{current}} of {{total}}"
+  },
+  "modules": {
+    "title": "Learning Modules",
+    "description": "Placeholder catalog route ready for curriculum content.",
+    "viewModule": "View module",
+    "detailTitle": "Module: {{moduleId}}",
+    "detailDescription": "This placeholder route will display lessons, prerequisites, and progress for this module.",
+    "openLesson": "Open Sample Lesson",
+    "backToModules": "Back to Modules"
+  },
+  "lesson": {
+    "title": "Interactive Lesson Shell",
+    "meta": "Module: {{moduleId}} · Lesson: {{lessonId}}",
+    "description": "Placeholder workspace reserved for the lazy-loaded 2D/3D simulation canvas, timeline controls, and explanations.",
+    "stepForward": "Next step",
+    "stepBack": "Previous step",
+    "reset": "Reset",
+    "currentStep": "Active step: {{step}}",
+    "exampleSentence": "The client sends a request to the server."
+  },
+  "about": {
+    "title": "About StackLens",
+    "description": "StackLens is an open, collaborative, static-first visual learning platform built with React, TypeScript, Vite, Three.js, React Flow, GSAP, Motion, and i18next.",
+    "architectureTitle": "Frontend Architecture",
+    "architectureBody": "No backend, database, or paid services are required. Simulation contracts are decoupled from React UI, renderers, and translations."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "description": "The route you requested does not exist in StackLens.",
+    "goHome": "Return Home"
+  },
+  "errorBoundary": {
+    "title": "Something went wrong",
+    "description": "An unexpected rendering error occurred. Try reloading this view.",
+    "retry": "Try again"
+  }
+}

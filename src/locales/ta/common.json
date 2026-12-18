@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "StackLens",
+    "tagline": "Full-stack software engineering concepts-ஐ visual-ஆ interactive-ஆ கத்துக்கலாம்."
+  },
+  "nav": {
+    "home": "Home",
+    "modules": "Modules",
+    "lesson": "Lesson Preview",
+    "about": "About",
+    "openMenu": "Navigation menu-ஐ திற",
+    "closeMenu": "Navigation menu-ஐ மூடு",
+    "collapseSidebar": "Sidebar-ஐ சுருக்கு",
+    "expandSidebar": "Sidebar-ஐ விரி"
+  },
+  "controls": {
+    "language": "மொழி",
+    "theme": "Theme",
+    "switchToLight": "Light theme-க்கு மாற்று",
+    "switchToDark": "Dark theme-க்கு மாற்று",
+    "english": "English",
+    "tamil": "தமிழ்"
+  },
+  "home": {
+    "badge": "Phase 1 · Architecture Setup",
+    "title": "Full-stack systems எப்படி work ஆகுதுன்னு நேர்ல பாக்கலாம்",
+    "description": "StackLens interactive 2D diagrams, 3D scenes, மற்றும் deterministic simulations மூலம் engineering concepts-ஐ எளிமையா புரிய வைக்குது.",
+    "exampleLabel": "மாதிரி bilingual விளக்கம்",
+    "exampleSentence": "Client ஒரு request-ஐ Server-க்கு அனுப்புது.",
+    "ctaModules": "Modules-ஐ பாருங்க",
+    "ctaLesson": "Lesson Route-ஐ திற",
+    "simulationCardTitle": "Simulation state மொழிக்கு independent-ஆ இருக்கும்",
+    "simulationCardDescription": "English மற்றும் Tamil இடையே மாற்றினாலும் playback அல்லது timeline state reset ஆகாது.",
+    "simulationStep": "Step {{current}} / {{total}}"
+  },
+  "modules": {
+    "title": "Learning Modules",
+    "description": "Curriculum content சேர்க்க தயாராக உள்ள placeholder catalog route.",
+    "viewModule": "Module-ஐ பாரு",
+    "detailTitle": "Module: {{moduleId}}",
+    "detailDescription": "இந்த placeholder route-ல் module lessons, prerequisites மற்றும் progress display ஆகும்.",
+    "openLesson": "Sample Lesson-ஐ திற",
+    "backToModules": "Modules-க்கு திரும்பு"
+  },
+  "lesson": {
+    "title": "Interactive Lesson Shell",
+    "meta": "Module: {{moduleId}} · Lesson: {{lessonId}}",
+    "description": "Lazy-loaded 2D/3D simulation canvas, timeline controls மற்றும் explanations-க்காக ஒதுக்கப்பட்ட placeholder workspace.",
+    "stepForward": "அடுத்த step",
+    "stepBack": "முந்தைய step",
+    "reset": "Reset",
+    "currentStep": "Active step: {{step}}",
+    "exampleSentence": "Client ஒரு request-ஐ Server-க்கு அனுப்புது."
+  },
+  "about": {
+    "title": "StackLens பற்றி",
+    "description": "StackLens என்பது React, TypeScript, Vite, Three.js, React Flow, GSAP, Motion மற்றும் i18next கொண்டு உருவாக்கப்பட்ட static-first visual learning platform.",
+    "architectureTitle": "Frontend Architecture",
+    "architectureBody": "Backend, database அல்லது paid services தேவையில்லை. Simulation contracts React UI, renderers மற்றும் translations-ல் இருந்து தனித்தனியாக பிரிக்கப்பட்டிருக்கும்."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page கிடைக்கவில்லை",
+    "description": "நீங்க தேடிய route StackLens-ல் இல்லை.",
+    "goHome": "Home-க்கு திரும்பு"
+  },
+  "errorBoundary": {
+    "title": "ஏதோ error ஆகிடுச்சு",
+    "description": "எதிர்பாராத rendering error ஏற்பட்டுள்ளது. மீண்டும் முயற்சி செய்யுங்க.",
+    "retry": "மீண்டும் முயற்சி"
+  }
+}
